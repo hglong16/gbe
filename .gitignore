@@ -1,0 +1,24 @@
+# Rust build artifacts
+/target/
+*/target/
+**/target/
+
+# Cargo lock files (keep for binaries, ignore for libraries)
+# Keeping them for reproducible builds
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Emulator saves
+*.sav
+*.state
+
+# WASM build output
+wasm/pkg/
