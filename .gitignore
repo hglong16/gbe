@@ -22,3 +22,34 @@
 
 # WASM build output
 wasm/pkg/
+
+# Claude Code workflow files (private, not for git)
+.claude/
+CLAUDE.md
+
+# Legal protection - prevent committing copyrighted content
+# Block ROM files (except test ROMs in designated folders)
+*.gb
+*.gbc
+*.dmg
+*.rom
+*.bin
+
+# Block firmware and BIOS files
+*.firmware
+*firmware*
+bootrom.*
+bios.*
+boot.rom
+
+# Block encryption keys and dumps
+keys.txt
+prod.keys
+title.keys
+*_keys.*
+*.keys
+
+# Allow test ROMs (homebrew and public domain only)
+!test_roms/homebrew/*.gb
+!test_roms/public_domain/*.gb
+!tests/*.gb
