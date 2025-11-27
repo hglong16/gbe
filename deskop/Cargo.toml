@@ -2,6 +2,13 @@
 name = "deskop"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+authors = ["hglong16"]
+description = "SDL2-based desktop frontend for Game Boy emulator"
+repository = "https://github.com/hglong16/gbe"
+readme = "../README.md"
+keywords = ["gameboy", "emulator", "sdl2"]
+categories = ["emulators"]
 
 [dependencies]
 gb_core = { path = "../core" }

@@ -2,6 +2,13 @@
 name = "gb_core"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+authors = ["hglong16"]
+description = "Platform-independent Game Boy emulator core library"
+repository = "https://github.com/hglong16/gbe"
+readme = "../README.md"
+keywords = ["gameboy", "emulator", "dmg", "retro"]
+categories = ["emulators"]
 
 [dependencies]
 wasm-timer = "0.2.5"
